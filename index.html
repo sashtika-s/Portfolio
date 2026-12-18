@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sashtika Suresh | Portfolio</title>
+    <style>
+        :root {
+            --primary: #0078d4;
+            --dark: #0f172a;
+            --text: #334155;
+            --bg: #f8fafc;
+            --card: #ffffff;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, var(--dark), var(--primary));
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        section {
+            background: var(--card);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 8px;
+        }
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .skill-tag {
+            background: #e0f2fe;
+            color: var(--primary);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .project-card {
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 20px;
+        }
+        .project-card h3 {
+            color: var(--dark);
+            margin-bottom: 8px;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+        }
+        .btn:hover {
+            background-color: #005a9e;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Sashtika Suresh</h1>
+        <p>Student Developer | Cloud &amp; Web Enthusiast</p>
+        <a href="#contact" class="btn">Get in Touch</a>
+    </header>
+
+    <div class="container">
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                Hello! I am Sashtika Suresh, a student at Karunya Institute of Technology and Sciences (KITS). 
+                I am passionate about cloud computing, Linux systems, and building clean, responsive web applications hosted on Microsoft Azure.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills">
+                <span class="skill-tag">HTML5 &amp; CSS3</span>
+                <span class="skill-tag">Microsoft Azure</span>
+                <span class="skill-tag">Git &amp; GitHub</span>
+                <span class="skill-tag">Ubuntu Linux</span>
+                <span class="skill-tag">Cloud Deployment</span>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3>Azure Cloud Portfolio</h3>
+                    <p>A personal portfolio website deployed automatically from GitHub to Microsoft Azure using CI/CD workflows.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Ubuntu Virtual Lab</h3>
+                    <p>Configured and managed an Ubuntu 24.04 LTS desktop environment for development and systems practice.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p><strong>Email:</strong> sashtikasuresh28@gmail.com</p>
+            <p><strong>GitHub:</strong> <a href="https://github.com" target="_blank">https://github.com</a></p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Sashtika Suresh | Hosted on Microsoft Azure</p>
+    </footer>
+
+</body>
+</html>
